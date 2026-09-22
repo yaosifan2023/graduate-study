@@ -1,0 +1,35 @@
+# LaTeX 编译产物
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+*.synctex.gz
+*.nav
+*.snm
+*.vrb
+*.xdv
+
+# Word/Office 临时文件
+~$*
+.~lock*
+
+# 大文件（按需取消注释）
+# *.zip
+# *.pth
+# *.onnx
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python（实验代码用）
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
