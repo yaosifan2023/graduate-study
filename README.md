@@ -2,6 +2,11 @@
 
 > 记录研究生阶段的学习过程、文献阅读、实验记录与毕业论文写作。
 
+## 研究生学习笔记
+
+- [Transformer 原理学习笔记](notes/transformer/README.md)
+- [查看学习笔记目录](notes/README.md)
+
 ## 📁 目录结构
 
 | 目录 | 用途 |
