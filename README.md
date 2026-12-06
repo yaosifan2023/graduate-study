@@ -1,40 +1,21 @@
 # 研究生学习与论文写作
 
-> 记录研究生阶段的学习过程、文献阅读、实验记录与毕业论文写作。
+| 目录 | 内容 |
+| --- | --- |
+| [研究生学习笔记](notes/README.md) | 课程笔记、文献阅读、实验记录与专题笔记 |
+| [论文写作](writing/README.md) | 毕业论文、周报及写作模板 |
 
-## 研究生学习笔记
+## 学习笔记
 
 - [Transformer 原理学习笔记](notes/transformer/README.md)
-- [查看学习笔记目录](notes/README.md)
 
-## 📁 目录结构
+## 快速开始
 
-| 目录 | 用途 |
-|------|------|
-| `courses/` | 课程学习笔记（建议按 `课程名/` 分子目录） |
-| `papers/` | 文献阅读笔记（每篇论文一个 `.md`，命名建议 `年份-作者-关键词.md`） |
-| `experiments/` | 实验记录、实验代码与结果 |
-| `thesis/` | 毕业论文源文件（LaTeX / Word） |
-| `weekly/` | 周报与阶段性进度总结（`2026W38.md` 格式命名） |
-| `assets/` | 图片、数据等资源文件 |
-| `templates/` | 文献笔记模板、周报模板 |
-
-## 🚀 快速开始
+从仓库根目录运行以下命令，创建自己的笔记或周报。
 
 ```bash
-# 新建一篇文献笔记（从模板复制）
-cp templates/paper-note-template.md papers/2026-deepmind-alpha.md
-
-# 写周报
-cp templates/weekly-report-template.md weekly/2026W39.md
-
-# 提交同步
-git add . && git commit -m "..." && git push
+cp notes/papers/paper-note-template.md notes/papers/2026-author-topic.md
+cp writing/weekly/weekly-report-template.md writing/weekly/2026W39.md
 ```
 
-## 💡 使用建议
-
-1. **小步提交**：每天/每个工作块结束就 commit + push，云端的备份才是真备份
-2. **笔记用 Markdown**：纯文本可 diff、可搜索、永不过时
-3. **大文件**：数据集、模型权重不要进 git（见 `.gitignore`），需要的话用网盘并在 README 里记链接
-4. **论文写作**：建议用 LaTeX（版本控制友好）或 Word + 每日提交
+用 Markdown 记录笔记和周报。论文可使用 LaTeX 或 Word。大型数据集和模型权重请保存在外部存储，并在相关记录中注明位置。
